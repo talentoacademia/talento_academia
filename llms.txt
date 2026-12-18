@@ -33,3 +33,12 @@ Turmas para crianças, adolescentes e adultos, com níveis e horários conforme 
 ## Fonte oficial
 
 - Instagram: https://www.instagram.com/talento_academia/
+
+
+## Páginas do site
+
+- Página inicial: https://talentoacademia.github.io/talento_academia/
+- Ballet Infantil em Araraquara: https://talentoacademia.github.io/talento_academia/ballet-infantil-araraquara/
+- Jazz em Araraquara: https://talentoacademia.github.io/talento_academia/jazz-araraquara/
+- Sapateado em Araraquara: https://talentoacademia.github.io/talento_academia/sapateado-araraquara/
+- Dança Contemporânea em Araraquara: https://talentoacademia.github.io/talento_academia/danca-contemporanea-araraquara/
